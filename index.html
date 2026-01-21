@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sharda Engineering Works | Excellence in Motion</title>
+    <meta name="description"
+        content="Sharda Engineering Works - Precision Engineering Solutions. New Website Coming Soon.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <!-- Montserrat (Professional Headers) & Roboto (Clean Body) -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Roboto:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="assets/logo.jpg" type="image/x-icon">
+</head>
+
+<body>
+
+    <!-- Dynamic Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Main Container - Flex Centered -->
+    <main class="container">
+        <div class="glass-card">
+            <header class="logo-header">
+                <div class="logo-box">
+                    <img src="assets/logo.jpg" alt="Sharda Engineering Works" class="logo">
+                </div>
+            </header>
+
+            <div class="text-content">
+                <h1 class="main-title">Sharda Engineering <span class="title-sub">Works</span></h1>
+                <p class="subtitle">We are upgrading our digital presence to serve you better. Precision, Quality, and
+                    Reliability.</p>
+            </div>
+
+            <div class="countdown-container" id="countdown">
+                <div class="time-box">
+                    <span class="time-value" id="days">00</span>
+                    <span class="time-label">Days</span>
+                </div>
+                <!-- Separator could be added here if needed, but keeping clean -->
+                <div class="time-box">
+                    <span class="time-value" id="hours">00</span>
+                    <span class="time-label">Hours</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-value" id="minutes">00</span>
+                    <span class="time-label">Minutes</span>
+                </div>
+                <div class="time-box">
+                    <span class="time-value" id="seconds">00</span>
+                    <span class="time-label">Seconds</span>
+                </div>
+            </div>
+
+            <form class="notify-form" onsubmit="event.preventDefault();">
+                <p class="notify-text">Notify me upon launch</p>
+                <div class="input-group">
+                    <input type="email" placeholder="Email Address" required>
+                    <button type="submit" class="btn-primary">Subscribe</button>
+                </div>
+            </form>
+
+            <footer class="footer-contact">
+                <p>&copy; 2026 Sharda Engineering Works. All Rights Reserved.</p>
+            </footer>
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="js/particles.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
